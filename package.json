@@ -1,0 +1,10 @@
+{
+  "name": "restaurant-menu",
+  "version": "1.0.0",
+  "scripts": {
+    "restaurant": "powershell -NoProfile -Command \"Start-Process 'C:\\xampp\\mysql\\bin\\mysqld.exe' -ArgumentList '--defaults-file=C:\\xampp\\mysql\\bin\\my.ini' -WindowStyle Hidden; Start-Sleep -Seconds 2; C:\\xampp\\mysql\\bin\\mysql.exe -u root -e 'source sql/schema.sql'; Start-Process 'http://localhost:8000'; C:\\xampp\\php\\php.exe -S localhost:8000\"",
+    "users": "C:\\xampp\\mysql\\bin\\mysql.exe -u root restaurant_db -e \"SELECT id, full_name, email, created_at FROM users;\"",
+    "orders": "C:\\xampp\\mysql\\bin\\mysql.exe -u root restaurant_db -e \"SELECT * FROM orders;\"",
+    "db": "C:\\xampp\\mysql\\bin\\mysql.exe -u root restaurant_db"
+  }
+}
